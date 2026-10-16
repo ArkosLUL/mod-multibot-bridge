@@ -10344,7 +10344,7 @@ void RunSelfActionCommand(
                 if (!botAI->IsAltBot())
                 {
                     factory.InitAttunementQuests();
-                    factory.InitBags(false);
+                    factory.InitBags();
                     factory.InitAmmo();
                     factory.InitFood();
                     factory.InitReagents();
@@ -10369,7 +10369,7 @@ void RunSelfActionCommand(
                     if (sPlayerbotAIConfig.altMaintenanceAttunementQs)
                         factory.InitAttunementQuests();
                     if (sPlayerbotAIConfig.altMaintenanceBags)
-                        factory.InitBags(false);
+                        factory.InitBags();
                     if (sPlayerbotAIConfig.altMaintenanceAmmo)
                         factory.InitAmmo();
                     if (sPlayerbotAIConfig.altMaintenanceFood)
