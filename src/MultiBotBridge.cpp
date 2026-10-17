@@ -15935,7 +15935,7 @@ bool ApplyMaintenanceToBot(Player* bot, PlayerbotAI* botAI, std::string& reason)
     if (!botAI->IsAltBot())
     {
         factory.InitAttunementQuests();
-        factory.InitBags(false);
+        factory.InitBags();
         factory.InitAmmo();
         factory.InitFood();
         factory.InitReagents();
@@ -15960,7 +15960,7 @@ bool ApplyMaintenanceToBot(Player* bot, PlayerbotAI* botAI, std::string& reason)
         if (PLAYERBOT_CONFIG(AltMaintenanceAttunementQs, altMaintenanceAttunementQs))
             factory.InitAttunementQuests();
         if (PLAYERBOT_CONFIG(AltMaintenanceBags, altMaintenanceBags))
-            factory.InitBags(false);
+            factory.InitBags();
         if (PLAYERBOT_CONFIG(AltMaintenanceAmmo, altMaintenanceAmmo))
             factory.InitAmmo();
         if (PLAYERBOT_CONFIG(AltMaintenanceFood, altMaintenanceFood))
